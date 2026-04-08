@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
+  <title id="title">A.Sy.B Automation Systems animated logo</title>
+  <desc id="desc">Animated vector logo for A.Sy.B Automation Systems with PLC icon, circuit lines, blue swoosh, and metallic wordmark.</desc>
+
+  <defs>
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3EE7FF"/>
+      <stop offset="55%" stop-color="#0EA5FF"/>
+      <stop offset="100%" stop-color="#0A4DCC"/>
+    </linearGradient>
+
+    <linearGradient id="silverGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F2F5F9"/>
+      <stop offset="50%" stop-color="#C8D0D8"/>
+      <stop offset="100%" stop-color="#8E99A4"/>
+    </linearGradient>
+
+    <linearGradient id="darkGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22303D"/>
+      <stop offset="100%" stop-color="#0E1722"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="miniGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <style>
+      .brand { font-family: Arial, Helvetica, sans-serif; font-weight: 800; letter-spacing: -0.02em; }
+      .sub { font-family: Arial, Helvetica, sans-serif; font-weight: 500; letter-spacing: 0.18em; }
+      .tag { font-family: Arial, Helvetica, sans-serif; font-weight: 500; letter-spacing: 0.14em; }
+      .pulse { animation: none; }
+      .pulse2 { animation: none; }
+      .floaty { animation: none; transform-origin: center; }
+      .trace { stroke-dasharray: 220; stroke-dashoffset: 220; animation: trace 3.2s ease-in-out infinite; }
+      .trace2 { stroke-dasharray: 260; stroke-dashoffset: 260; animation: trace 3.8s ease-in-out infinite 0.4s; }
+      .trace3 { stroke-dasharray: 300; stroke-dashoffset: 300; animation: trace 4.2s ease-in-out infinite 0.8s; }
+      .trace4 { stroke-dasharray: 330; stroke-dashoffset: 330; animation: trace 4.6s ease-in-out infinite 1.1s; }
+      .swoosh { animation: none; }
+      .word { animation: none; }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.65; }
+        50% { opacity: 1; }
+      }
+      @keyframes pulse2 {
+        0%, 100% { opacity: 0.5; }
+        50% { opacity: 0.95; }
+      }
+      @keyframes floaty {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-4px); }
+      }
+      @keyframes trace {
+        0% { stroke-dashoffset: 220; opacity: 0.35; }
+        35% { opacity: 1; }
+        65% { opacity: 1; }
+        100% { stroke-dashoffset: 0; opacity: 0.45; }
+      }
+      @keyframes glow {
+        0%, 100% { opacity: 0.85; filter: drop-shadow(0 0 6px rgba(62,231,255,0.22)); }
+        50% { opacity: 1; filter: drop-shadow(0 0 16px rgba(62,231,255,0.42)); }
+      }
+      @keyframes shine {
+        0%, 100% { opacity: 0.96; }
+        50% { opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .pulse, .pulse2, .floaty, .trace, .trace2, .trace3, .trace4, .swoosh, .word { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <g class="floaty">
+    <g transform="translate(75 115)">
+      <g stroke="url(#blueGrad)" stroke-width="8" fill="none" stroke-linecap="round" filter="url(#miniGlow)">
+        <path class="trace" d="M0 210 H75 Q95 210 110 198 L122 182"/>
+        <path class="trace2" d="M12 250 H86 Q106 250 119 238 L134 218"/>
+        <path class="trace3" d="M0 292 H102 Q122 292 138 278 L152 258"/>
+        <path class="trace4" d="M25 334 H120 Q145 334 160 316 L174 290"/>
+      </g>
+      <g fill="#38D8FF" filter="url(#miniGlow)">
+        <circle class="pulse" cx="0" cy="210" r="9"/>
+        <circle class="pulse2" cx="12" cy="250" r="9"/>
+        <circle class="pulse" cx="0" cy="292" r="9"/>
+        <circle class="pulse2" cx="25" cy="334" r="9"/>
+      </g>
+
+      <g transform="translate(85 25)">
+        <rect x="0" y="0" rx="18" ry="18" width="110" height="205" fill="url(#darkGrad)" stroke="#264355" stroke-width="4"/>
+        <rect x="14" y="14" rx="8" ry="8" width="82" height="48" fill="#101A23" stroke="#5A7489" stroke-width="2"/>
+        <text x="55" y="48" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#EAF2F8">PLC</text>
+        <rect x="16" y="74" rx="10" ry="10" width="78" height="56" fill="#102A40" stroke="#2DBEFF" stroke-width="2.2"/>
+        <g>
+          <rect x="20" y="150" width="16" height="50" rx="3" fill="#0A1016" stroke="#617180"/>
+          <rect x="72" y="150" width="16" height="50" rx="3" fill="#0A1016" stroke="#617180"/>
+          <rect x="40" y="158" width="28" height="10" rx="3" fill="#C9D6E1" opacity="0.85"/>
+          <rect x="40" y="176" width="28" height="10" rx="3" fill="#C9D6E1" opacity="0.6"/>
+        </g>
+      </g>
+
+      <g transform="translate(202 25)">
+        <rect x="0" y="0" width="44" height="205" rx="8" fill="url(#darkGrad)" stroke="#264355" stroke-width="3"/>
+        <rect x="52" y="0" width="44" height="205" rx="8" fill="url(#darkGrad)" stroke="#264355" stroke-width="3"/>
+        <rect x="104" y="0" width="44" height="205" rx="8" fill="url(#darkGrad)" stroke="#264355" stroke-width="3"/>
+        <rect x="156" y="0" width="44" height="205" rx="8" fill="url(#darkGrad)" stroke="#264355" stroke-width="3"/>
+
+        <g fill="#34D399" filter="url(#miniGlow)">
+          <rect class="pulse" x="12" y="38" width="8" height="8" rx="2"/><rect class="pulse2" x="26" y="38" width="8" height="8" rx="2"/>
+          <rect class="pulse2" x="12" y="56" width="8" height="8" rx="2"/><rect class="pulse" x="26" y="56" width="8" height="8" rx="2"/>
+          <rect class="pulse" x="64" y="50" width="8" height="8" rx="2"/><rect class="pulse2" x="78" y="50" width="8" height="8" rx="2"/>
+        </g>
+        <g fill="#2DBEFF" filter="url(#miniGlow)">
+          <rect class="pulse2" x="116" y="38" width="8" height="8" rx="2"/><rect class="pulse" x="130" y="38" width="8" height="8" rx="2"/>
+          <rect class="pulse" x="116" y="56" width="8" height="8" rx="2"/><rect class="pulse2" x="130" y="56" width="8" height="8" rx="2"/>
+          <rect class="pulse" x="168" y="44" width="8" height="8" rx="2"/><rect class="pulse2" x="182" y="44" width="8" height="8" rx="2"/>
+          <rect class="pulse2" x="168" y="62" width="8" height="8" rx="2"/><rect class="pulse" x="182" y="62" width="8" height="8" rx="2"/>
+        </g>
+      </g>
+    </g>
+
+    <g fill="none" stroke-linecap="round">
+      <path class="swoosh" d="M615 88 C 920 20, 1280 30, 1460 160" stroke="url(#blueGrad)" stroke-width="12" filter="url(#softGlow)"/>
+      <path class="swoosh" d="M1456 160 C 1515 220, 1510 330, 1385 408" stroke="url(#blueGrad)" stroke-width="12" filter="url(#softGlow)"/>
+      <path class="swoosh" d="M1420 460 C 1180 540, 820 540, 525 460" stroke="url(#blueGrad)" stroke-width="9" filter="url(#softGlow)"/>
+      <path d="M620 88 C 950 8, 1325 28, 1495 174" stroke="url(#silverGrad)" stroke-width="5" opacity="0.9"/>
+      <path d="M1430 460 C 1190 535, 830 535, 540 462" stroke="url(#silverGrad)" stroke-width="4" opacity="0.9"/>
+      <circle class="pulse" cx="1228" cy="72" r="7" fill="#BDF5FF" filter="url(#softGlow)"/>
+      <circle class="pulse2" cx="1180" cy="505" r="6" fill="#BDF5FF" filter="url(#softGlow)"/>
+    </g>
+
+    <g class="word" transform="translate(710 118)">
+      <text class="brand" x="0" y="155" font-size="170" fill="url(#silverGrad)">A</text>
+      <text class="brand" x="162" y="155" font-size="170" fill="url(#silverGrad)">.</text>
+      <text class="brand" x="205" y="155" font-size="170" fill="url(#blueGrad)">S</text>
+      <text class="brand" x="307" y="155" font-size="170" fill="url(#blueGrad)">y</text>
+      <text class="brand" x="401" y="155" font-size="170" fill="url(#silverGrad)">.</text>
+      <text class="brand" x="443" y="155" font-size="170" fill="url(#silverGrad)">B</text>
+
+      <text class="sub" x="0" y="236" font-size="58" fill="url(#silverGrad)">AUTOMATION SYSTEMS</text>
+      <text class="tag" x="0" y="330" font-size="22" fill="url(#blueGrad)">PLC PROGRAMMING &amp; INDUSTRIAL SOLUTIONS</text>
+    </g>
+  </g>
+</svg>
